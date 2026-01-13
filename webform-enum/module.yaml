@@ -1,0 +1,17 @@
+name: webform-enum
+description: Enumerate web forms on a given webpage URL
+type: python
+author: hmza
+version: 1.0.0
+tags:
+- web
+- enumeration
+- forms
+options:
+  url:
+    type: string
+    description: Webpage URL to scan for forms
+    required: true
+required: null
+github_url: 'https://github.com/hmZa-Sfyn/lanmanvan'
+x_url: ''
